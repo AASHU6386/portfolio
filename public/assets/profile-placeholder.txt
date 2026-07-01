@@ -1,0 +1,3 @@
+Replace this with your profile photo file.
+
+Use an image named profile.jpg in the public/assets folder for your portfolio hero section.

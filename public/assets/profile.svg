@@ -1,0 +1,10 @@
+<svg width="500" height="500" viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="500" height="500" rx="50" fill="#111926" />
+  <circle cx="250" cy="180" r="90" fill="#1e293b" />
+  <path d="M150 420c0-60 50-110 110-110s110 50 110 110" fill="#1e293b" />
+  <g opacity="0.75" stroke="#38bdf8" stroke-width="18">
+    <circle cx="250" cy="180" r="108" />
+    <path d="M150 420c0-60 50-110 110-110s110 50 110 110" />
+  </g>
+  <text x="50%" y="480" dominant-baseline="middle" text-anchor="middle" fill="#94a3b8" font-family="Inter, sans-serif" font-size="28">Replace profile.jpg</text>
+</svg>

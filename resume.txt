@@ -1,0 +1,47 @@
+Aashu Tiwari
+Full Stack Developer
+
+Contact
+Email: tiwariaashu491@gmail.com
+Phone: +91 98765 43210
+LinkedIn: https://linkedin.com/in/aashu-tiwari
+GitHub: https://github.com/AASHU6386
+Location: Lucknow, India
+
+Professional Summary
+I am a motivated full-stack developer with hands-on experience in building responsive websites and backend applications. My expertise includes modern UI design, Node.js/Express server development, and delivering polished, mobile-friendly digital experiences.
+
+Skills
+- HTML5, CSS3, JavaScript
+- Node.js, Express, REST API development
+- Responsive web design, mobile-first layouts
+- Git, GitHub, version control workflows
+- Cross-browser compatibility and website performance
+
+Experience
+- Developed a responsive portfolio website with a working contact form, backend message persistence, and downloadable resume.
+- Implemented server-side form handling using Express and stored submissions in a JSON data file.
+- Designed and coded a mobile-friendly user interface with accessible navigation and clear content hierarchy.
+
+Education & Certificates
+- Full Stack Web Development Certificate
+- Responsive Design Certificate
+- Git & GitHub Workflow Certificate
+- Backend Development Certificate
+
+Projects
+Portfolio Website
+- Built a complete personal portfolio with sections for about, projects, certificates, resume, and contact.
+- Included a mobile-friendly hero section, resume download, and professional project showcase.
+
+Certificate Showcase
+- Created a certificate section to highlight achievements in web development and workflow tools.
+- Included links to GitHub and resume download for recruiter convenience.
+
+Responsive UI Design
+- Delivered a responsive layout that adapts cleanly across desktop, tablet, and mobile screens.
+- Added interactive elements such as a mobile navigation menu and contact form feedback.
+
+Languages
+- English
+- Hindi
